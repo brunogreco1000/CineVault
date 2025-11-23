@@ -1,0 +1,60 @@
+# --- NODE ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# --- ENV FILES ---
+.env
+.env.* 
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- BUILD OUTPUT ---
+dist/
+build/
+.tmp/
+.temp/
+
+# --- NEXT.JS ---
+.next/
+out/
+.next/cache/
+
+# --- TYPESCRIPT ---
+*.tsbuildinfo
+
+# --- NESTJS ---
+# compiled files
+**/dist/
+**/build/
+
+# --- LOGS ---
+logs/
+*.log
+*.log.*
+log/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# --- OS FILES ---
+.DS_Store
+Thumbs.db
+
+# --- EDITOR ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# --- MISC ---
+coverage/
